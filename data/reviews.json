@@ -28543,5 +28543,49 @@
   "date": "2026-11-30",
   "date_estimated": false,
   "seq": 2595
+ },
+ {
+  "id": "109656358",
+  "product_no": 11,
+  "product_name": "젠제네틱스 포타슘 칼륨 (20ea)",
+  "ratings": 5,
+  "content": "몸이 항상 부어서 후기보고 주문해 봤어요~~~효과 좋음꾸준하게 먹어볼 생각 이에요~갠적으로 저는 맛은좀 별루에요ㅜㅠ(2026-12-01 11:56:54 에 등록된 네이버 페이 구매평)",
+  "option": "",
+  "date": "2026-12-01",
+  "date_estimated": false,
+  "seq": 2596
+ },
+ {
+  "id": "109664232",
+  "product_no": 71,
+  "product_name": "[젠제네틱스] 칼륨/마그네슘/비타민B컴플렉스 생애 첫 구매 EVENT",
+  "ratings": 4,
+  "content": "잘 산 것 같아 기분이 좋아요 😍😍",
+  "option": "수량선택=🔥BEST🔥[생애 첫 1+1] 젠제네틱스 붓기파우더 데이팩 2 box",
+  "date": "2026-12-02",
+  "date_estimated": true,
+  "seq": 2597
+ },
+ {
+  "id": "109664230",
+  "product_no": 71,
+  "product_name": "[젠제네틱스] 칼륨/마그네슘/비타민B컴플렉스 생애 첫 구매 EVENT",
+  "ratings": 4,
+  "content": "만족스러워요 붓기에 최고에요 👍 매우 빠른 효과",
+  "option": "수량선택=[생애 첫 1+1] 젠제네틱스 마그네슘 데이팩 2 box",
+  "date": "2026-12-02",
+  "date_estimated": true,
+  "seq": 2598
+ },
+ {
+  "id": "109664228",
+  "product_no": 71,
+  "product_name": "[젠제네틱스] 칼륨/마그네슘/비타민B컴플렉스 생애 첫 구매 EVENT",
+  "ratings": 4,
+  "content": "만족스러워요 붓기에 최고에요 😃 매우 빠른 효과",
+  "option": "수량선택=[지금 36%▼] 젠제네틱스 붓기파우더 데이팩 1 box",
+  "date": "2026-12-02",
+  "date_estimated": true,
+  "seq": 2599
  }
 ]
